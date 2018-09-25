@@ -53,7 +53,7 @@ sinon les `Map` étant passées par référence vont se modifier entre les nivea
 
 ## Heuristique
 
-Avec la réduction des domaines, on peut maintenant différencier les variables sur le critère de la taille de leur domaine.
+Avec la réduction des domaines, on peut maintenant différencier les variables sur le critère de la taille de leur domaine.  
 Ajoutez l'implémentation des heuristiques de choix de variables et valeurs suivante, les heuristiques choisies étant configurées à la création de la classe `Backtrack`.
 - Choix de la variable la moins/plus contrainte
 - Choix de la variable avec le domaine le plus petit/grand
