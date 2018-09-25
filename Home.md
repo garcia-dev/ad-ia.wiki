@@ -20,3 +20,13 @@ Créer un package Java nommé `examples`, et y créer une classe donnant accès 
 - Enfin, aucune voiture n'a à la fois un toit ouvrant et une sono
 
 Pour la seconde contrainte, on pourra la réécrire comme un ensemble de règles (une par couleur), ou encore créer une classe `ConstraintDisjunction` permettant de représenter des contraintes consistant en la disjonction de plusieurs contraintes (design pattern « Composite »).
+
+
+# Backtracking 
+Créer un package Java nommé ppc, et y créer
+- Une classe nommée `Backtracking` qui prend en paramètre de constructeur les variables et les contraintes.
+- Avec une méthode `solution()` qui ressort la prochaine solution du CSP, ou `null` s’il n’y en a plus.
+- En utilisant l'algorithme de backtracking
+
+Appliquez cette résolution à vos variables et contrainte de l'exemple de voiture,  
+le but est d’énumérer toutes les solutions possibles, c'est-à-dire toutes les configuration de voiture respectant les directives de l'exemple.
