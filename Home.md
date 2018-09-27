@@ -48,7 +48,7 @@ Il faut appeler `filter` sur les contraintes temps qu'au moins une contrainte fi
 Si le domaine d'une variable est de taille 0 alors cette étape du backtrack est insatisfiable.  
 Si le domaine d'une variable est de taille 1 alors il faut assigner la variable et refaire la vérification de satisfaction et de filtrage sur ce niveau.  
 
-Note d'implémentation: pensez à copier votre `Map<Variable, Set<String>>` entre chaque niveau de backtrack,
+Note d'implémentation : pensez à copier votre `Map<Variable, Set<String>>` entre chaque niveau de backtrack,
 sinon les `Map` étant passées par référence vont se modifier entre les niveaux.
 
 ## Heuristique
