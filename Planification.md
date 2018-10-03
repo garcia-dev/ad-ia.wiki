@@ -7,7 +7,7 @@ En vous fondant sur le travail d’implémentation d’un problème de satisfa
 
 Implémentez les fonctions (au bon niveau dans la hiérarchie des classes) :
 - `isApplicable` qui vérifie si une action est applicable dans un état donné ;
-- satisfies qui vérifie si un état donné satisfait les états finaux ;
+- `satisfies` qui vérifie si un état donné satisfait les états finaux ;
 - `apply` qui applique une action donnée dans un état donné.
 
 Les deux premières fonctions retournent un booléen. Pour la dernière fonction, vous prendrez garde à bien retourner une nouvelle instance de l’état.
