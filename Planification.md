@@ -36,7 +36,7 @@ Dans le paquetage `example`, implémentez un classe `AssemblyLine` qui simule u
 
 Au besoin implémentez d’autres variables d’états, d’autres règles et d’autres actions afin d’enrichir le problème.
 
-# 3 Instantiation d’un problème de planification
+# 3 Instanciation d’un problème de planification
 
 Implémentez dans `AssemblyLine` une fonction qui génère aléatoirement un état but cohérent : une voiture doit avoir tous les composants avec une couleur (plusieurs composants peuvent avoir une même couleur). Les états initiaux sont toujours les mêmes : aucune pièce n’est présente et toutes les pièces sont grises.
 
