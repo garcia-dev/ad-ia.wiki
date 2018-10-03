@@ -1,5 +1,3 @@
-# 1  Représentation des objets et contraintes
-
 ## Représentations
 
 Créer un package Java nommé `representations`, et y créer
