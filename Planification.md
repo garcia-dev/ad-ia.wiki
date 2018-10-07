@@ -1,6 +1,6 @@
 # Implémentation d’un problème de planification
 
-En vous fondant sur le travail d’implémentation d’un problème de satisfaction de contrainte, implémentez un problème de planification dans un paquetage `planning`. Vous devez développer :
+En vous fondant sur le travail d’implémentation d’un problème de satisfaction de contrainte, implémentez un problème de planification dans un paquetage `planning`. Vous devez développer :
 - Une classe `State` qui représente une affectation d’un ensemble de `Variable`.
 - Une classe `Action` qui représente (comme son nom l’indique) une action. Cette classe doit permettre d’exprimer des affectations de `Variable` représentant les préconditions et les effets. Pensez à utiliser ou vous inspirer de la classe `Rule`.
 - Une classe `PlanningProblem` qui représente un problème de planification. Cette classe doit permettre d’exprimer l’état initial, les états finaux et la liste des actions à disposition du planificateur.
