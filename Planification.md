@@ -1,4 +1,4 @@
-## 1. Implémentation d’un problème de planification
+# Implémentation d’un problème de planification
 
 En vous fondant sur le travail d’implémentation d’un problème de satisfaction de contrainte, implémentez un problème de planification dans un paquetage `planning`. Vous devez développer :
 - Une classe `State` qui représente une affectation d’un ensemble de `Variable`.
@@ -12,7 +12,7 @@ Implémentez les fonctions (au bon niveau dans la hiérarchie des classes) :
 
 Les deux premières fonctions retournent un booléen. Pour la dernière fonction, vous prendrez garde à bien retourner une nouvelle instance de l’état.
 
-## 2. Application : une chaîne de montage de voiture
+# Application : une chaîne de montage de voiture
 
 Dans le paquetage `example`, implémentez un classe `AssemblyLine` qui simule une chaîne de montage (simplifiée !) de voiture. Une voiture est définie par :
 
@@ -36,11 +36,11 @@ Dans le paquetage `example`, implémentez un classe `AssemblyLine` qui simule u
 
 Au besoin implémentez d’autres variables d’états, d’autres règles et d’autres actions afin d’enrichir le problème.
 
-## 3. Instanciation d’un problème de planification
+# Instanciation d’un problème de planification
 
 Implémentez dans `AssemblyLine` une fonction qui génère aléatoirement un état but cohérent : une voiture doit avoir tous les composants avec une couleur (plusieurs composants peuvent avoir une même couleur). Les états initiaux sont toujours les mêmes : aucune pièce n’est présente et toutes les pièces sont grises.
 
-## 4. Implémentation des algorithmes de résolution
+# Implémentation des algorithmes de résolution
 
 Implémentez dans la classe PlanningProblem les trois algorithmes suivants :
 1. recherche en profondeur ;
@@ -49,7 +49,7 @@ Implémentez dans la classe PlanningProblem les trois algorithmes suivants :
 
 Afin d’expérimenter ces algorithmes, implémentez des _sondes_ qui comptent le nombre de nœuds explorés par chaque algorithme. Générez un grand nombre de problèmes et calculez, pour chaque algorithme, le nombre moyen de nœuds explorés avant d’atteindre un but. Indiquez les résultats dans un commentaire d’en-tête de votre classe `PlanningProblem`.
 
-## 5. Implémentation du coût des actions
+# Implémentation du coût des actions
 
 Étendez la classe `PlanningProblem` en une classe `PlanningProblemWithCost` qui intègre une fonction de coût pour chaque action. Donnez un coût à toutes les actions :
 - les actions d’installation d’une pièce unique coûtent 2 ;
@@ -57,7 +57,7 @@ Étendez la classe `PlanningProblem` en une classe `PlanningProblemWithCost` qu
 - les actions de peinture précise du toit coûtent 2 ;
 - les actions de peinture à large effet coûtent 1.
 
-## 6. Implémentation des algorithmes de recherche
+# Implémentation des algorithmes de recherche
 
 Implémentez les deux algorithmes suivants :
 1. algorithme de Dijkstra ;
