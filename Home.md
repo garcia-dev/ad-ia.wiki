@@ -4,7 +4,7 @@ Créer un package Java nommé `representations`, et y créer
 - une classe Variable, possédant un nom (`String`) et un domaine (`Set<String>`)
 - une interface `Constraint`, possédant des méthodes `getScope()` et `isSatisfiedBy(Map<Variable, String>)`
 - une classe `AllEqualConstraint`, pour représenter les contraintes imposant qu'un ensemble donné de variables prennent la même valeur
-- une classe `Rule`, pour représenter les contraintes de la forme `(x = a && y = b && ...) -> (z = c || t = d || ...)`
+- une classe `Rule`, pour représenter les contraintes de la forme `(x = a && y = b && ...) -> (z = c || t = d || ...)`
 - une classe `Disjunction`, pour représenter les contraintes de la forme `(z = c || t = d || ...)` (réutiliser la classe Rule)
 - une classe `IncompatibilityConstraint`, pour représenter les contraintes de la forme ! `(x = a && y = b && ...)` (réutiliser la classe `Rule`)
 
