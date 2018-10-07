@@ -1,4 +1,4 @@
-## Représentations
+# Représentations
 
 Créer un package Java nommé `representations`, et y créer
 - une classe Variable, possédant un nom (`String`) et un domaine (`Set<String>`)
@@ -10,7 +10,7 @@ Créer un package Java nommé `representations`, et y créer
 
 Tester, avec des exemples bien choisis, l'implémentation de la méthode `isSatisfiedBy` dans ces classes. En particulier, pour la classe `Rule`, tester avec au moins quatre exemples différents (satisfaisant ou falsifiant la prémisse, et satisfaisant ou falsifiant la conclusion).
 
-## Exemple
+# Exemple
 Créer un package Java nommé `examples`, et y créer une classe donnant accès à un ensemble de variables et de contraintes représentant l'exemple suivant :
 - Les voitures du catalogue ont toutes le toit, le capot et le hayon de la même couleur
 - Toutes vérifient qu'au moins l'un des deux côtés (gauche et droite) est de la même couleur que le toit
