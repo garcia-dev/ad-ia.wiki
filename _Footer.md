@@ -1,0 +1,1 @@
+[(Ecampus) Aide à la décision et Intelligence artificielle](https://ecampus.unicaen.fr/course/view.php?id=15154)
