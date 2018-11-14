@@ -1,3 +1,8 @@
+1. [Backtracking](https://github.com/garcia-dev/ad-ia/wiki/Backtracking)  
+2. [Planification](https://github.com/garcia-dev/ad-ia/wiki/Planification)  
+3. [Extraction](https://github.com/garcia-dev/ad-ia/wiki/Extraction-de-connaissances)  
+4. [Diagnostic](https://github.com/garcia-dev/ad-ia/wiki/Diagnostic)
+
 # Représentations
 
 Créer un package Java nommé `representations`, et y créer
