@@ -1,0 +1,5 @@
+1. [Représentation des objets et contraintes](https://github.com/garcia-dev/ad-ia/wiki/Représentation-des-objets-et-contraintes)  
+2. [Backtracking](https://github.com/garcia-dev/ad-ia/wiki/Backtracking)  
+3. [Planification](https://github.com/garcia-dev/ad-ia/wiki/Planification)  
+4. [Extraction](https://github.com/garcia-dev/ad-ia/wiki/Extraction-de-connaissances)  
+5. [Diagnostic](https://github.com/garcia-dev/ad-ia/wiki/Diagnostic)
